@@ -1,6 +1,6 @@
 # Daffa Fairuzya — Portfolio
 
-Static portfolio with 12 projects, a draggable gallery, video previews, project pages, About and contact.
+Static portfolio with 15 projects, a draggable gallery, video previews, project pages, About and contact.
 
 HTML, CSS and JavaScript files are at the repository root, with local images and MP4 excerpts. No build or external dependencies required.
 
